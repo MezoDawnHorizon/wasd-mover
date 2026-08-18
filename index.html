@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WASD Mover</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="panel">
+      <h1>WASD Mover</h1>
+
+      <p class="hint">
+        Select the <strong>WASD Move</strong> tool in the toolbar, click a
+        token, map, or attachment, then hold
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move it.
+      </p>
+
+      <div id="speed-row" class="row" hidden>
+        <label for="speed-input">Speed</label>
+        <input id="speed-input" type="range" min="50" max="900" step="10" />
+        <span id="speed-value"></span>
+      </div>
+      <p id="speed-readonly" class="hint" hidden></p>
+
+      <label class="row checkbox-row">
+        <input id="controls-checkbox" type="checkbox" />
+        <span
+          >On-screen movement buttons<br /><span class="hint"
+            >(only visible to you, on this device)</span
+          ></span
+        >
+      </label>
+    </div>
+    <script type="module" src="/src/settings.js"></script>
+  </body>
+</html>

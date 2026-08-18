@@ -1,0 +1,80 @@
+:root {
+  --panel-bg: rgba(33, 29, 26, 0.88);
+  --hairline: #4a4034;
+  --accent: #c98a3e;
+  --accent-bright: #e3a855;
+  --text: #ece4d6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: transparent;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 2px;
+}
+
+.dpad {
+  display: grid;
+  grid-template-columns: 44px 44px 44px;
+  grid-template-rows: 44px 44px 44px;
+  gap: 6px;
+  padding: 8px;
+  background: var(--panel-bg);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  backdrop-filter: blur(2px);
+}
+
+.dpad button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--accent-bright);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--hairline);
+  border-radius: 10px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+  transition:
+    background-color 80ms ease,
+    transform 80ms ease;
+}
+
+.dpad button.is-active {
+  background: var(--accent);
+  color: #211d1a;
+  transform: scale(0.92);
+}
+
+.dpad-center {
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dpad button {
+    transition: none;
+  }
+}
