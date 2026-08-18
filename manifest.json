@@ -4,12 +4,12 @@
   "manifest_version": 1,
   "description": "Move the selected token, map, or attachment with WASD.",
   "author": "Your Name",
-  "icon": "/icon.svg",
-  "background_url": "/background.html",
+  "icon": "/wasd-mover/icon.svg",
+  "background_url": "/wasd-mover/background.html",
   "action": {
     "title": "WASD Mover",
-    "icon": "/icon.svg",
-    "popover": "/index.html",
+    "icon": "/wasd-mover/icon.svg",
+    "popover": "/wasd-mover/index.html",
     "width": 230,
     "height": 270
   }
