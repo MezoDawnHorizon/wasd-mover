@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "description": "Move the selected token, map, or attachment with WASD.",
-  "author": "Your Name",
+  "author": "mezodawnhorizon",
   "icon": "/wasd-mover/icon.svg",
   "background_url": "/wasd-mover/background.html",
   "action": {
